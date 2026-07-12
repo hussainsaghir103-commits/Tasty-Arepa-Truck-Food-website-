@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tasty Arepa — Venezuelan & Colombian Food Truck, Houston</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+  .hero{min-height:94vh;display:flex;flex-direction:column;justify-content:center;padding:0 6vw;position:relative;}
+  .hero h1{font-size:clamp(2.8rem,7.5vw,5.6rem);line-height:1.03;max-width:14ch;}
+  .hero h1 .accent{color:var(--aji);}
+  .hero p.lead{max-width:520px;margin-top:24px;font-size:1.15rem;line-height:1.6;color:var(--ink-soft);}
+  .hero-ctas{display:flex;gap:16px;margin-top:38px;flex-wrap:wrap;}
+  .hero-stats{display:flex;gap:46px;margin-top:64px;flex-wrap:wrap;}
+  .hero-stats div .num{font-family:'Manrope',sans-serif;font-weight:800;font-size:2rem;color:var(--ink);}
+  .hero-stats div .lbl{font-size:0.78rem;color:var(--ink-soft);margin-top:2px;}
+
+  .dish-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;}
+  @media(max-width:1000px){ .dish-grid{grid-template-columns:repeat(2,1fr);} }
+  @media(max-width:600px){ .dish-grid{grid-template-columns:1fr;} }
+  .dish-card{
+    background:var(--cream-2);border-radius:24px;padding:32px 26px;
+    border:1px solid var(--line);transition:transform 0.25s, box-shadow 0.25s;
+    position:relative;
+  }
+  .dish-card:hover{transform:translateY(-6px);box-shadow:0 20px 40px rgba(43,27,20,0.1);}
+  .dish-card .emoji{font-size:2.2rem;margin-bottom:18px;display:inline-block;}
+  .dish-card .fave{
+    position:absolute;top:22px;right:22px;background:var(--aji);color:var(--cream);
+    font-family:'Space Mono',monospace;font-size:0.62rem;letter-spacing:0.06em;text-transform:uppercase;
+    padding:5px 11px;border-radius:100px;
+  }
+  .dish-card h3{font-size:1.25rem;margin-bottom:10px;}
+  .dish-card p{font-size:0.9rem;color:var(--ink-soft);line-height:1.55;}
+
+  .story-wide{
+    background:var(--ink);color:var(--cream);border-radius:32px;margin:0 6vw;
+    padding:70px 56px;display:grid;grid-template-columns:1.1fr 1fr;gap:50px;align-items:center;
+  }
+  @media(max-width:900px){ .story-wide{grid-template-columns:1fr;padding:48px 30px;} }
+  .story-wide h2{color:var(--cream);font-size:clamp(1.9rem,3.6vw,2.7rem);margin-bottom:20px;}
+  .story-wide p{color:rgba(251,244,230,0.75);line-height:1.7;font-size:1rem;}
+  .story-wide .stat-row{display:flex;gap:40px;margin-top:26px;}
+  .story-wide .stat-row .num{font-family:'Manrope',sans-serif;font-weight:800;font-size:1.8rem;color:var(--masa);}
+  .story-wide .stat-row .lbl{font-size:0.72rem;color:rgba(251,244,230,0.6);}
+  .quote-stack{display:flex;flex-direction:column;gap:20px;}
+  .quote-stack .q{background:rgba(251,244,230,0.06);border:1px solid rgba(251,244,230,0.12);border-radius:16px;padding:20px 22px;font-size:0.9rem;font-style:italic;line-height:1.6;}
+  .quote-stack .q .who{margin-top:10px;font-style:normal;font-family:'Space Mono',monospace;font-size:0.68rem;color:var(--masa);}
+
+  .cta-band{
+    margin:0 6vw;padding:70px 56px;border-radius:32px;
+    background:linear-gradient(120deg, var(--masa), var(--blush));
+    display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:30px;
+  }
+  .cta-band h2{font-size:clamp(1.7rem,3.2vw,2.4rem);max-width:16ch;}
+</style>
+</head>
+<body>
+
+<div class="fluid-bg" aria-hidden="true"><span class="b1"></span><span class="b2"></span><span class="b3"></span></div>
+
+<nav>
+  <a href="index.html" class="logo">Tasty <span>Arepa</span></a>
+  <div class="nav-links">
+    <a href="index.html" class="active">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="visit.html">Visit</a>
+  </div>
+  <a href="visit.html" class="pill-btn primary">Order Now →</a>
+</nav>
+
+<header class="hero">
+  <div class="badge-pill"><span class="dot"></span>FAMILY-RUN SINCE 2015 · HOUSTON HEIGHTS</div>
+  <h1>Venezuelan flavor,<br>cut <span class="accent">no corners.</span></h1>
+  <p class="lead">Hand-pressed arepas, loaded hot dogs, and Colombian street food — griddled to order from our truck on White Oak Drive.</p>
+  <div class="hero-ctas">
+    <a href="visit.html" class="pill-btn primary">Find the Truck →</a>
+    <a href="menu.html" class="pill-btn ghost">See Full Menu</a>
+  </div>
+  <div class="hero-stats">
+    <div><div class="num">2015</div><div class="lbl">Founded</div></div>
+    <div><div class="num">4.1★</div><div class="lbl">Avg. Rating</div></div>
+    <div><div class="num">500+</div><div class="lbl">Reviews</div></div>
+  </div>
+</header>
+
+<section id="favorites">
+  <div class="section-head">
+    <span class="mono">Fan Favorites</span>
+    <h2>The dishes people drive back for.</h2>
+    <p>Everything's made to order — these four are what regulars ask for by name.</p>
+  </div>
+  <div class="dish-grid">
+    <div class="dish-card">
+      <span class="fave">Signature</span>
+      <span class="emoji">🧀</span>
+      <h3>Queso de Mano Arepa</h3>
+      <p>Hand-pressed corn arepa stuffed with warm, stretchy hand-cheese. The pull is the whole point.</p>
+    </div>
+    <div class="dish-card">
+      <span class="fave">Best Seller</span>
+      <span class="emoji">🥩</span>
+      <h3>La Boluda</h3>
+      <p>Shredded beef, melted cheese, avocado, and house sauces over crisped green plantain.</p>
+    </div>
+    <div class="dish-card">
+      <span class="fave">Late Night</span>
+      <span class="emoji">🌭</span>
+      <h3>Colombiano Hot Dog</h3>
+      <p>Premium wiener buried in white cheese, potato chips, quail egg, and a five-sauce pileup.</p>
+    </div>
+    <div class="dish-card">
+      <span class="fave">Table Starter</span>
+      <span class="emoji">🧈</span>
+      <h3>Tequeños (x4)</h3>
+      <p>Venezuelan cheese sticks, fried fresh, served with garlic sauce and pink sauce for dipping.</p>
+    </div>
+  </div>
+</section>
+
+<section id="story">
+  <div class="story-wide">
+    <div>
+      <span class="mono" style="color:var(--masa);">Our Story</span>
+      <h2>A Latin family kitchen, still parked in the same spot.</h2>
+      <p>Tasty Arepa started in 2015 as a family project — bringing Venezuela's corn-and-cheese comfort food to a city that had barely tasted it. The menu grew into a full Venezuelan and Colombian street food lineup, but the truck never moved off White Oak Drive, and the same family still runs the window.</p>
+      <div class="stat-row">
+        <div><div class="num">100%</div><div class="lbl">Health Score</div></div>
+        <div><div class="num">Wed–Sun</div><div class="lbl">Open Late</div></div>
+      </div>
+    </div>
+    <div class="quote-stack">
+      <div class="q">"Delivery still arrived hot, and the cheese pull on the queso de mano arepa lived up to the hype."<div class="who">— YELP DELIVERY ORDER</div></div>
+      <div class="q">"Service feels like family — happy to walk first-timers through the menu."<div class="who">— GOOGLE REVIEW</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="cta">
+  <div class="cta-band">
+    <h2>Hungry? The truck's open Wed through Sun.</h2>
+    <a href="visit.html" class="pill-btn primary" style="background:var(--ink);box-shadow:none;">Get Directions →</a>
+  </div>
+</section>
+
+<footer>
+  <h2>Come taste why Houston keeps coming back.</h2>
+  <div class="foot-grid">
+    <div class="foot-col">
+      <span class="mono">Visit</span>
+      <p>2803 White Oak Dr<br>Houston, TX 77007</p>
+    </div>
+    <div class="foot-col">
+      <span class="mono">Contact</span>
+      <a href="tel:+18327579066">(832) 757-9066</a>
+    </div>
+    <div class="foot-col">
+      <span class="mono">Hours</span>
+      <p>Wed–Thu 5–10PM<br>Fri–Sat 2PM/5PM–12AM<br>Sun 2–10PM</p>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <span>© 2026 Tasty Arepa Food Truck</span>
+    <span>Houston, TX</span>
+  </div>
+</footer>
+
+</body>
+</html>

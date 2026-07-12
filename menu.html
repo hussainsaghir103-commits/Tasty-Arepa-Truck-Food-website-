@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menu — Tasty Arepa</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+  .menu-hero{padding:180px 6vw 60px;position:relative;}
+  .menu-hero h1{font-size:clamp(2.6rem,6vw,4.4rem);max-width:16ch;}
+  .menu-hero p{margin-top:18px;max-width:520px;color:var(--ink-soft);font-size:1.08rem;line-height:1.6;}
+
+  .cat-nav{
+    display:flex;gap:14px;padding:0 6vw 50px;flex-wrap:wrap;position:relative;
+  }
+  .cat-nav a{
+    padding:10px 20px;border-radius:100px;border:1.5px solid var(--line);
+    font-size:0.85rem;font-weight:600;transition:border-color 0.2s, color 0.2s, background 0.2s;
+  }
+  .cat-nav a:hover{border-color:var(--aji);color:var(--aji);background:rgba(225,81,43,0.06);}
+
+  .menu-cat{padding:60px 6vw;}
+  .menu-cat .cat-label{display:flex;align-items:baseline;gap:16px;margin-bottom:36px;}
+  .menu-cat .cat-label h2{font-size:clamp(1.7rem,3vw,2.3rem);}
+  .menu-cat .cat-label .mono{color:var(--aji);font-size:0.75rem;}
+  .item-list{display:grid;grid-template-columns:1fr 1fr;gap:20px 40px;}
+  @media(max-width:800px){ .item-list{grid-template-columns:1fr;} }
+  .item{
+    display:flex;justify-content:space-between;gap:16px;
+    padding:20px 0;border-bottom:1px dashed var(--line);
+  }
+  .item .name{font-family:'Manrope',sans-serif;font-weight:700;font-size:1.05rem;margin-bottom:6px;}
+  .item .desc{font-size:0.88rem;color:var(--ink-soft);line-height:1.5;max-width:34ch;}
+  .item .flag{
+    font-family:'Space Mono',monospace;font-size:0.62rem;color:var(--aji);
+    background:rgba(225,81,43,0.09);padding:3px 9px;border-radius:100px;
+    align-self:flex-start;white-space:nowrap;
+  }
+  .alt-bg{background:var(--cream-2);}
+</style>
+</head>
+<body>
+
+<div class="fluid-bg" aria-hidden="true"><span class="b1"></span><span class="b2"></span><span class="b3"></span></div>
+
+<nav>
+  <a href="index.html" class="logo">Tasty <span>Arepa</span></a>
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="menu.html" class="active">Menu</a>
+    <a href="visit.html">Visit</a>
+  </div>
+  <a href="visit.html" class="pill-btn primary">Order Now →</a>
+</nav>
+
+<header class="menu-hero">
+  <div class="badge-pill"><span class="dot"></span>MADE TO ORDER</div>
+  <h1>The full menu, straight off the griddle.</h1>
+  <p>Prices vary slightly by season and market cost — ask at the window or check the order app for today's pricing.</p>
+</header>
+
+<div class="cat-nav">
+  <a href="#arepas">Arepas</a>
+  <a href="#starters">Empanadas & Tequeños</a>
+  <a href="#mains">Burgers & Hot Dogs</a>
+  <a href="#sides">Sides</a>
+  <a href="#drinks">Drinks</a>
+</div>
+
+<section class="menu-cat" id="arepas">
+  <div class="cat-label"><span class="mono">01</span><h2>Arepas</h2></div>
+  <div class="item-list">
+    <div class="item">
+      <div><div class="name">Queso de Mano Arepa</div><div class="desc">Hand-pressed corn arepa stuffed with warm, stretchy Venezuelan hand-cheese.</div></div>
+      <span class="flag">Signature</span>
+    </div>
+    <div class="item">
+      <div><div class="name">La Boluda</div><div class="desc">Shredded beef, mozzarella, pico de gallo, avocado, and house sauces over fried green plantain.</div></div>
+      <span class="flag">Best Seller</span>
+    </div>
+    <div class="item">
+      <div><div class="name">Pollo Arepa</div><div class="desc">Same loaded build as the Boluda, swapped to grilled chicken.</div></div>
+    </div>
+    <div class="item">
+      <div><div class="name">Pabellón Arepa</div><div class="desc">The classic Venezuelan combo — shredded beef, black beans, sweet plantain, and cheese.</div></div>
+    </div>
+    <div class="item">
+      <div><div class="name">Cachapa</div><div class="desc">Fresh grilled sweet-corn dough, folded and stuffed with double queso de mano.</div></div>
+      <span class="flag">Sweet & Savory</span>
+    </div>
+    <div class="item">
+      <div><div class="name">Chicharrón Arepa</div><div class="desc">Crispy fried pork served alongside a traditional hand-pressed arepa.</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="menu-cat alt-bg" id="starters">
+  <div class="cat-label"><span class="mono">02</span><h2>Empanadas & Tequeños</h2></div>
+  <div class="item-list">
+    <div class="item">
+      <div><div class="name">Tequeños (x4)</div><div class="desc">Fried Venezuelan cheese sticks, served with garlic sauce and pink sauce.</div></div>
+      <span class="flag">Table Starter</span>
+    </div>
+    <div class="item">
+      <div><div class="name">Shredded Beef Empanadas</div><div class="desc">Golden fried empanadas packed with seasoned shredded beef. Pick three.</div></div>
+    </div>
+    <div class="item">
+      <div><div class="name">Chicken Empanadas</div><div class="desc">Same crisp shell, filled with juicy shredded chicken.</div></div>
+    </div>
+    <div class="item">
+      <div><div class="name">Venezuelan Cheese Rolls (x4)</div><div class="desc">Large soft rolls packed with Venezuelan cheese, finished with garlic and pink sauce.</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="menu-cat" id="mains">
+  <div class="cat-label"><span class="mono">03</span><h2>Burgers & Hot Dogs</h2></div>
+  <div class="item-list">
+    <div class="item">
+      <div><div class="name">Dirty Love Burger</div><div class="desc">Premium beef, caramelized onion, bacon, ham, potato chips, mozzarella, and a five-sauce pileup.</div></div>
+      <span class="flag">Fan Favorite</span>
+    </div>
+    <div class="item">
+      <div><div class="name">Choriburger</div><div class="desc">Same loaded build as the Dirty Love, built on a premium chorizo-beef patty.</div></div>
+    </div>
+    <div class="item">
+      <div><div class="name">Colombiano Hot Dog</div><div class="desc">Premium wiener topped with white cheese, potato chips, quail egg, and pineapple, blueberry, and pink sauces.</div></div>
+      <span class="flag">Late Night</span>
+    </div>
+    <div class="item">
+      <div><div class="name">Colombian Sausage Dog</div><div class="desc">Authentic Colombian pork sausage with the same loaded hot dog toppings.</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="menu-cat alt-bg" id="sides">
+  <div class="cat-label"><span class="mono">04</span><h2>Sides</h2></div>
+  <div class="item-list">
+    <div class="item"><div><div class="name">Maduros</div><div class="desc">Sweet fried ripe plantains.</div></div></div>
+    <div class="item"><div><div class="name">Patacones</div><div class="desc">Twice-fried green plantain, pressed flat and crisped.</div></div></div>
+    <div class="item"><div><div class="name">Chicken Wings</div><div class="desc">Fried wings, tossed to order.</div></div></div>
+    <div class="item"><div><div class="name">French Fries</div><div class="desc">Classic side, also used as a hot dog topping.</div></div></div>
+  </div>
+</section>
+
+<section class="menu-cat" id="drinks">
+  <div class="cat-label"><span class="mono">05</span><h2>Drinks</h2></div>
+  <div class="item-list">
+    <div class="item"><div><div class="name">Mazana Soda</div><div class="desc">A Colombian apple soda regulars say tastes like home.</div></div></div>
+    <div class="item"><div><div class="name">Bottled Water</div><div class="desc">Cold and simple.</div></div></div>
+  </div>
+</section>
+
+<footer>
+  <h2>Come taste why Houston keeps coming back.</h2>
+  <div class="foot-grid">
+    <div class="foot-col"><span class="mono">Visit</span><p>2803 White Oak Dr<br>Houston, TX 77007</p></div>
+    <div class="foot-col"><span class="mono">Contact</span><a href="tel:+18327579066">(832) 757-9066</a></div>
+    <div class="foot-col"><span class="mono">Hours</span><p>Wed–Thu 5–10PM<br>Fri–Sat 2PM/5PM–12AM<br>Sun 2–10PM</p></div>
+  </div>
+  <div class="foot-bottom"><span>© 2026 Tasty Arepa Food Truck</span><span>Houston, TX</span></div>
+</footer>
+
+</body>
+</html>
